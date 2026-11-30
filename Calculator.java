@@ -1,0 +1,53 @@
+package Day8Task.Set3Java;
+
+import java.util.Scanner;
+
+public class Calculator {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.println("Enter First Number:");
+        double a = sc.nextDouble();
+
+        System.out.println("Enter Second Number:");
+        double b = sc.nextDouble();
+
+
+        System.out.println("1.Addition");
+        System.out.println("2.subtraction");
+        System.out.println("3.Multplication");
+        System.out.println("4.Division");
+        
+
+        System.out.println("Choose your Choice:");
+        int choice = sc.nextInt();
+
+
+        switch(choice) {
+            case 1:
+                System.out.println("Addition:" +(a+b));
+                break;
+            
+            case 2:
+                System.out.println("Subtraction:" + (a-b));
+                break;
+
+            case 3:
+                System.out.println("Multiplication:" + (a*b));
+                break;
+
+            case 4:
+                if(b != 0){
+                    System.out.println("Divided:" + (a/b));
+                } else {
+                    System.out.println("Cannot Divided by zero!!!!!!");
+                }
+                break;
+
+
+            default:
+                System.out.println("Invalid Choice!!!!!");
+
+        }
+    }
+}
